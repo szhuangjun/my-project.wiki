@@ -12,7 +12,7 @@ cnpm init然后一路回车
 一个空的package就创建好了，这个时候cnpm i不会安装任何package，因为package.json里面没有任何依赖。
 
 
-三、安装gulp
+三、局部安装gulp
 cnpm i --save-dev gulp
 安装之后在my-project目录运行gulp -v，可以看到gulp包的版本
 
