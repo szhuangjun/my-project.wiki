@@ -1,3 +1,6 @@
+gulp搭建一个最基本的网站框架
+
+
 一、基础建设
 node -v
 npm -v
@@ -24,6 +27,7 @@ cnpm i --save-dev gulp-minify-css
 cnpm i --save-dev gulp-uglify
 cnpm i --save-dev gulp-rename
 cnpm i --save-dev browser-sync
+
 
 四、确定目录结构，编写gulpfile.js脚本
 
